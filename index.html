@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Grid Background -->
+    <div class="grid-background"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-bracket">[</span>
+                <span class="logo-text">PORTFOLIO</span>
+                <span class="logo-bracket">]</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-index="0">HOME</a></li>
+                <li><a href="#work" class="nav-link" data-index="1">WORK</a></li>
+                <li><a href="#about" class="nav-link" data-index="2">ABOUT</a></li>
+                <li><a href="#contact" class="nav-link" data-index="3">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-wrapper">
+            <div class="hero-content">
+                <div class="hero-intro">
+                    <span class="intro-text">HELLO, I'M</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-part">FRONTEND</span>
+                    <span class="title-part">DEVELOPER</span>
+                </h1>
+                <p class="hero-description">웹 인터페이스를 만드는 개발자입니다. 코드로 아이디어를 현실로 만듭니다.</p>
+                <div class="hero-actions">
+                    <a href="#work" class="action-btn primary">
+                        <span>VIEW WORK</span>
+                        <div class="btn-line"></div>
+                    </a>
+                    <a href="#contact" class="action-btn secondary">
+                        <span>GET IN TOUCH</span>
+                        <div class="btn-line"></div>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-grid">
+                    <div class="grid-item" data-item="1"></div>
+                    <div class="grid-item" data-item="2"></div>
+                    <div class="grid-item" data-item="3"></div>
+                    <div class="grid-item" data-item="4"></div>
+                    <div class="grid-item" data-item="5"></div>
+                    <div class="grid-item" data-item="6"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-box">
+                <div class="stat-number" data-target="50">0</div>
+                <div class="stat-label">PROJECTS</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" data-target="5">0</div>
+                <div class="stat-label">YEARS</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" data-target="100">0</div>
+                <div class="stat-label">COMMITS</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work">
+        <div class="container">
+            <div class="section-intro">
+                <span class="section-num">01</span>
+                <h2 class="section-title">SELECTED WORK</h2>
+            </div>
+            <div class="work-list">
+                <div class="work-item" data-index="0">
+                    <div class="work-left">
+                        <span class="work-number">01</span>
+                        <div class="work-year">2024</div>
+                    </div>
+                    <div class="work-right">
+                        <h3 class="work-title">E-Commerce Platform</h3>
+                        <p class="work-desc">React와 TypeScript를 활용한 전자상거래 플랫폼 개발</p>
+                        <div class="work-tech">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Node.js</span>
+                        </div>
+                        <a href="#" class="work-link">VIEW PROJECT →</a>
+                    </div>
+                </div>
+                <div class="work-item" data-index="1">
+                    <div class="work-left">
+                        <span class="work-number">02</span>
+                        <div class="work-year">2024</div>
+                    </div>
+                    <div class="work-right">
+                        <h3 class="work-title">Dashboard Application</h3>
+                        <p class="work-desc">실시간 데이터 시각화 대시보드</p>
+                        <div class="work-tech">
+                            <span>Vue.js</span>
+                            <span>D3.js</span>
+                            <span>Python</span>
+                        </div>
+                        <a href="#" class="work-link">VIEW PROJECT →</a>
+                    </div>
+                </div>
+                <div class="work-item" data-index="2">
+                    <div class="work-left">
+                        <span class="work-number">03</span>
+                        <div class="work-year">2023</div>
+                    </div>
+                    <div class="work-right">
+                        <h3 class="work-title">Mobile Web App</h3>
+                        <p class="work-desc">모바일 우선 설계 웹 애플리케이션</p>
+                        <div class="work-tech">
+                            <span>Next.js</span>
+                            <span>Tailwind</span>
+                            <span>PWA</span>
+                        </div>
+                        <a href="#" class="work-link">VIEW PROJECT →</a>
+                    </div>
+                </div>
+                <div class="work-item" data-index="3">
+                    <div class="work-left">
+                        <span class="work-number">04</span>
+                        <div class="work-year">2023</div>
+                    </div>
+                    <div class="work-right">
+                        <h3 class="work-title">Design System</h3>
+                        <p class="work-desc">재사용 가능한 컴포넌트 라이브러리</p>
+                        <div class="work-tech">
+                            <span>Storybook</span>
+                            <span>Design Tokens</span>
+                            <span>Accessibility</span>
+                        </div>
+                        <a href="#" class="work-link">VIEW PROJECT →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-intro">
+                <span class="section-num">02</span>
+                <h2 class="section-title">ABOUT</h2>
+            </div>
+            <div class="about-wrapper">
+                <div class="about-text">
+                    <p>프론트엔드 개발자로서 사용자 중심의 인터페이스를 만드는 것에 관심이 있습니다. 깔끔한 코드와 직관적인 사용자 경험 사이의 균형을 추구합니다.</p>
+                    <p>최신 웹 기술에 대한 지속적인 학습과 실무 경험을 통해 더 나은 솔루션을 제공하고자 합니다.</p>
+                </div>
+                <div class="skills-wrapper">
+                    <h3 class="skills-title">TECHNICAL SKILLS</h3>
+                    <div class="skills-list">
+                        <div class="skill-row" data-skill="JavaScript">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                            <span class="skill-value">90%</span>
+                        </div>
+                        <div class="skill-row" data-skill="TypeScript">
+                            <span class="skill-name">TypeScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                            <span class="skill-value">85%</span>
+                        </div>
+                        <div class="skill-row" data-skill="React">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                            <span class="skill-value">88%</span>
+                        </div>
+                        <div class="skill-row" data-skill="Vue.js">
+                            <span class="skill-name">Vue.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                            <span class="skill-value">80%</span>
+                        </div>
+                        <div class="skill-row" data-skill="CSS">
+                            <span class="skill-name">CSS/SCSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="92"></div>
+                            </div>
+                            <span class="skill-value">92%</span>
+                        </div>
+                        <div class="skill-row" data-skill="Node.js">
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                            <span class="skill-value">75%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-intro">
+                <span class="section-num">03</span>
+                <h2 class="section-title">CONTACT</h2>
+            </div>
+            <div class="contact-wrapper">
+                <p class="contact-text">프로젝트나 협업에 관심이 있으시다면 언제든지 연락주세요.</p>
+                <div class="contact-grid">
+                    <a href="mailto:hello@example.com" class="contact-card">
+                        <div class="contact-icon">@</div>
+                        <div class="contact-info">
+                            <span class="contact-label">EMAIL</span>
+                            <span class="contact-value">hello@example.com</span>
+                        </div>
+                        <div class="contact-arrow">→</div>
+                    </a>
+                    <a href="https://github.com" class="contact-card" target="_blank">
+                        <div class="contact-icon">GH</div>
+                        <div class="contact-info">
+                            <span class="contact-label">GITHUB</span>
+                            <span class="contact-value">github.com</span>
+                        </div>
+                        <div class="contact-arrow">→</div>
+                    </a>
+                    <a href="https://linkedin.com" class="contact-card" target="_blank">
+                        <div class="contact-icon">IN</div>
+                        <div class="contact-info">
+                            <span class="contact-label">LINKEDIN</span>
+                            <span class="contact-value">linkedin.com</span>
+                        </div>
+                        <div class="contact-arrow">→</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> | All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
